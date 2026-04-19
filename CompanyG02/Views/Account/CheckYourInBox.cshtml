@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Check Your Inbox";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="text-center">
+
+    <!-- Icon -->
+    <div class="mb-4">
+        <i class="fa fa-envelope-open-text fa-4x text-primary"></i>
+    </div>
+
+    <!-- Title -->
+    <h3 class="mb-3">Check Your Inbox 📩</h3>
+
+    <!-- Message -->
+    <p class="text-muted">
+        We’ve sent a password reset link to your email.<br />
+        Please check your inbox and follow the instructions.
+    </p>
+
+    <!-- Gmail Button -->
+    <div class="mt-4">
+        <a href="https://mail.google.com/mail/u/0/#inbox"
+           target="_blank"
+           class="btn btn-primary w-100 mb-2">
+            <i class="fa fa-envelope me-2"></i> Open Gmail Inbox
+        </a>
+
+        <!-- Back to Login -->
+        <a asp-action="Login" class="btn btn-outline-secondary w-100">
+            <i class="fa fa-arrow-left me-1"></i> Back to Login
+        </a>
+    </div>
+
+</div>

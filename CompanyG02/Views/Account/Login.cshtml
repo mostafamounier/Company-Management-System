@@ -1,0 +1,56 @@
+﻿@model LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<h1>Login</h1>
+
+<form asp-action="Login" method="post">
+
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+
+
+    <!-- Email -->
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+        <label asp-for="Password" class="form-label"></label>
+        <input asp-for="Password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+
+    <!-- Is Confirmed -->
+    <div class="form-check mb-3">
+        <input asp-for="RemmeberMe" class="form-check-input" />
+        <label asp-for="RemmeberMe" class="form-check-label">
+            Confirm Account
+        </label>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit" class="btn btn-primary w-100">
+        <i class="fa fa-user-plus me-1"></i> Login
+    </button>
+
+</form>
+
+<!-- Link to Login -->
+<div class="text-center mt-3">
+    <a asp-action="Register">Are you not have an account? Register</a>
+</div>
+
+<div class="text-center mt-3">
+    <a asp-action="ForgetPassword">do you forget password ? </a>
+</div>
+
+@section validate {
+    <partial name="_ValidationScriptsPartial" />
+}

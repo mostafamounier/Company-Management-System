@@ -1,0 +1,69 @@
+﻿@model CompanyG02PL.ViewModels.RegisterViewModel
+
+@{
+    ViewData["Title"] = "Register";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<form asp-action="Register" method="post">
+
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+    <!-- First Name -->
+    <div class="mb-3">
+        <label asp-for="FName" class="form-label"></label>
+        <input asp-for="FName" class="form-control" />
+        <span asp-validation-for="FName" class="text-danger"></span>
+    </div>
+
+    <!-- Last Name -->
+    <div class="mb-3">
+        <label asp-for="LName" class="form-label"></label>
+        <input asp-for="LName" class="form-control" />
+        <span asp-validation-for="LName" class="text-danger"></span>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+        <label asp-for="Password" class="form-label"></label>
+        <input asp-for="Password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+    <!-- Confirm Password -->
+    <div class="mb-3">
+        <label asp-for="ConfirmPassword" class="form-label"></label>
+        <input asp-for="ConfirmPassword" class="form-control" />
+        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+    </div>
+
+    <!-- Is Confirmed -->
+    <div class="form-check mb-3">
+        <input asp-for="IsConfirmed" class="form-check-input" />
+        <label asp-for="IsConfirmed" class="form-check-label">
+            Confirm Account
+        </label>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit" class="btn btn-primary w-100">
+        <i class="fa fa-user-plus me-1"></i> Register
+    </button>
+
+</form>
+
+<!-- Link to Login -->
+<div class="text-center mt-3">
+    <a asp-action="Login">Already have an account? Login</a>
+</div>
+
+@section validate {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,12 @@
+﻿@model EmpolyeeViewModel;
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<form class="form-group" asp-controller="Empolyee" asp-action="Edit" method="post">
+
+    <partial name="Partial_Layouts/Create_Edit"  />
+    <input type="submit" value="Save" class="btn btn-primary" />
+</form>

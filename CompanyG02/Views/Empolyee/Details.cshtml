@@ -1,0 +1,39 @@
+﻿@model EmpolyeeViewModel;
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<form class="form-group" asp-controller="Empolyee" asp-action="Details" method="get">
+    @Html.AntiForgeryToken()
+
+    <label asp-for="Name" class="col-form-label"></label>
+    <input asp-for="Name" class="form-control" readonly/>
+    <span asp-validation-for="Name" class="text-danger"></span>
+
+    <label asp-for="Age" class="col-form-label"></label>
+    <input asp-for="Age" class="form-control" readonly />
+
+
+    <label asp-for="HireDate" class="col-form-label"></label>
+    <input asp-for="HireDate" class="form-control" readonly />
+
+    <label asp-for="Address" class="col-form-label"></label>
+    <input asp-for="Address" class="form-control" readonly />
+    <span asp-validation-for="Address" class="text-danger"></span>
+    <label asp-for="Email" class="col-form-label"></label>
+    <input asp-for="Email" class="form-control" readonly />
+
+    <label asp-for="Phone" class="col-form-label"></label>
+    <input asp-for="Phone" class="form-control" readonly />
+
+    <label asp-for="Salary" class="col-form-label"></label>
+    <input asp-for="Salary" class="form-control" readonly />
+
+    <label asp-for="IsActive" class="col-form-label"></label>
+    <input asp-for="IsActive" class="form-control" readonly />
+
+    <a asp-controller="Empolyee" asp-action="Index" class="btn btn-secondary">Back to List</a>
+
+</form>

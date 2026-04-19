@@ -1,0 +1,22 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<form class="form-group" asp-action="Edit">
+    <span asp-validation-summary="all"></span>
+    <label asp-for="Code" class="col-form-label"></label>
+    <input asp-for="Code" class="form-control" />
+    <span asp-validation-for="Code" class="text-danger">
+    </span>
+    <label asp-for="Name" class="col-form-label"></label>
+    <input asp-for="Name" class="form-control" />
+    <span asp-validation-for="Name" class="text-danger">
+    </span>
+    <label asp-for="DateOfCreation" class="col-form-label"></label>
+    <input asp-for="DateOfCreation" class="form-control" />
+    <a asp-controller="Department" asp-action="Index" class="btn-secondary">Back to List</a>
+    <input type="submit" value="Save" class="btn-primary" />
+</form>

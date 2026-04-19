@@ -1,0 +1,32 @@
+﻿@model EmpolyeeViewModel
+@Html.AntiForgeryToken()
+
+<label asp-for="Name" class="col-form-label"></label>
+<input asp-for="Name" class="form-control" />
+<span asp-validation-for="Name" class="text-danger"></span>
+
+<label asp-for="Age" class="col-form-label"></label>
+<input asp-for="Age" class="form-control" />
+
+
+<label asp-for="HireDate" class="col-form-label"></label>
+<input asp-for="HireDate" class="form-control" />
+
+<label asp-for="Address" class="col-form-label"></label>
+<input asp-for="Address" class="form-control" />
+<span asp-validation-for="Address" class="text-danger"></span>
+<label asp-for="Email" class="col-form-label"></label>
+<input asp-for="Email" class="form-control" />
+
+<label asp-for="Phone" class="col-form-label"></label>
+<input asp-for="Phone" class="form-control" />
+
+<label asp-for="Salary" class="col-form-label"></label>
+<input asp-for="Salary" class="form-control" />
+
+<label asp-for="IsActive" class="col-form-label"></label>
+<input asp-for="IsActive" class="form-control" />
+
+<lable class="col-form-label" asp-for="Image">Image</lable>
+<input class="form-control" asp-for="Image" />
+<a asp-controller="Empolyee" asp-action="Index" class="btn btn-secondary">Back to List</a>

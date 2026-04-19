@@ -1,0 +1,15 @@
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\bin\Debug\net5.0\CompanyG02BLL.deps.json
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\bin\Debug\net5.0\CompanyG02BLL.dll
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\bin\Debug\net5.0\CompanyG02BLL.pdb
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\bin\Debug\net5.0\CompanyG02DAL.dll
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\bin\Debug\net5.0\CompanyG02DAL.pdb
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.csproj.AssemblyReference.cache
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.AssemblyInfoInputs.cache
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.AssemblyInfo.cs
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.csproj.CoreCompileInputs.cache
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG.FEDC259D.Up2Date
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.dll
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\refint\CompanyG02BLL.dll
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\CompanyG02BLL.pdb
+C:\Users\desha\source\repos\CompanyG02\CompanyG02BLL\obj\Debug\net5.0\ref\CompanyG02BLL.dll
