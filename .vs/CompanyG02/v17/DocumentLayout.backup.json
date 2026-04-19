@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\desha\\source\\repos\\CompanyG02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\viewmodels\\forgetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\viewmodels\\forgetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\views\\account\\checkyourinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\views\\account\\checkyourinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67EA56EF-C316-4D69-8406-015F47885A02}|CompanyG02DAL\\CompanyG02DAL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02dal\\models\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67EA56EF-C316-4D69-8406-015F47885A02}|CompanyG02DAL\\CompanyG02DAL.csproj|solutionrelative:companyg02dal\\models\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02bll\\interfaces\\igenericrpository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|solutionrelative:companyg02bll\\interfaces\\igenericrpository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02bll\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|solutionrelative:companyg02bll\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02bll\\repositrios\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{762EAA63-0FF7-41F0-9E86-8FC27B226F01}|CompanyG02BLL\\CompanyG02BLL.csproj|solutionrelative:companyg02bll\\repositrios\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\viewmodels\\empolyeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\viewmodels\\empolyeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\views\\empolyee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\views\\empolyee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|c:\\users\\desha\\source\\repos\\companyg02\\companyg02\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C493F0A5-5403-4151-B601-EFACAB842E58}|CompanyG02\\CompanyG02PL.csproj|solutionrelative:companyg02\\viewmodels\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 199,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\appsettings.json",
+              "RelativeDocumentMoniker": "CompanyG02\\appsettings.json",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\appsettings.json",
+              "RelativeToolTip": "CompanyG02\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T16:21:21.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Program.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\Program.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Program.cs",
+              "RelativeToolTip": "CompanyG02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T16:21:16.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "CompanyG02\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "CompanyG02\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAGgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T13:30:14.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\UserViewModel.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\ViewModels\\UserViewModel.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\UserViewModel.cs",
+              "RelativeToolTip": "CompanyG02\\ViewModels\\UserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:27:08.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Controllers\\UserController.cs",
+              "RelativeToolTip": "CompanyG02\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:27:06.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CompanyG02\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAwwIQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:08:39.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "CompanyG02\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "CompanyG02\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T14:44:46.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "CompanyG02\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T14:42:04.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "CompanyG02\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T14:04:59.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckYourInBox.cshtml",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Account\\CheckYourInBox.cshtml",
+              "RelativeDocumentMoniker": "CompanyG02\\Views\\Account\\CheckYourInBox.cshtml",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Account\\CheckYourInBox.cshtml",
+              "RelativeToolTip": "CompanyG02\\Views\\Account\\CheckYourInBox.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T11:03:13.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02DAL\\models\\Email.cs",
+              "RelativeDocumentMoniker": "CompanyG02DAL\\models\\Email.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02DAL\\models\\Email.cs",
+              "RelativeToolTip": "CompanyG02DAL\\models\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:20:52.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ForgetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\ForgetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\ViewModels\\ForgetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\ForgetPasswordViewModel.cs",
+              "RelativeToolTip": "CompanyG02\\ViewModels\\ForgetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:56:45.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Startup.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\Startup.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Startup.cs",
+              "RelativeToolTip": "CompanyG02\\Startup.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwFIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:48:18.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IGenericRpository.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\interfaces\\IGenericRpository.cs",
+              "RelativeDocumentMoniker": "CompanyG02BLL\\interfaces\\IGenericRpository.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\interfaces\\IGenericRpository.cs",
+              "RelativeToolTip": "CompanyG02BLL\\interfaces\\IGenericRpository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:08:53.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\interfaces\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "CompanyG02BLL\\interfaces\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\interfaces\\IDepartmentRepository.cs",
+              "RelativeToolTip": "CompanyG02BLL\\interfaces\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:08:51.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\repositrios\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "CompanyG02BLL\\repositrios\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02BLL\\repositrios\\GenericRepository.cs",
+              "RelativeToolTip": "CompanyG02BLL\\repositrios\\GenericRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T18:12:47.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmpolyeeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\EmpolyeeViewModel.cs",
+              "RelativeDocumentMoniker": "CompanyG02\\ViewModels\\EmpolyeeViewModel.cs",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\ViewModels\\EmpolyeeViewModel.cs",
+              "RelativeToolTip": "CompanyG02\\ViewModels\\EmpolyeeViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA4wBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T17:15:08.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_AuthLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "CompanyG02\\Views\\Shared\\_AuthLayout.cshtml",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeToolTip": "CompanyG02\\Views\\Shared\\_AuthLayout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T13:31:40.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Empolyee\\Create.cshtml",
+              "RelativeDocumentMoniker": "CompanyG02\\Views\\Empolyee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\desha\\source\\repos\\CompanyG02\\CompanyG02\\Views\\Empolyee\\Create.cshtml",
+              "RelativeToolTip": "CompanyG02\\Views\\Empolyee\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T17:13:59.872Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
